@@ -30,7 +30,7 @@ dev = [
     "mamushi==0.0.4",
     "pre-commit==3.8.0",
     "ruff==0.6.9",
-    "pytest==8.2.2",
+    "pytest==9.0.3",
     "plyvel-ci==1.5.1",
     "jupyter==1.0.0",
     "python-dotenv==1.0.1",
